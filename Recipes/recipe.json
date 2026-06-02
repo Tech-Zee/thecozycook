@@ -1,0 +1,1849 @@
+{
+  "lava-cake": {
+    "title": "Chocolate Lava Cake",
+    "image": "../../IMG/lavacake.jpeg" ,
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": [
+      "1 cup dark chocolate",
+      "1/2 cup butter",
+      "2 eggs",
+      "1/4 cup sugar",
+      "1/4 cup flour"
+    ],
+    "steps": [
+      "Preheat oven to 180°C",
+      "Melt chocolate and butter",
+      "Mix eggs and sugar",
+      "Add flour and chocolate",
+      "Bake for 12 minutes"
+    ],
+    "video": "https://www.youtube.com/embed/EaljSnLrJW8",
+    "videoTitle":"How to make chocolate lava cake"
+  },
+
+  "smoothie-bowl": {
+    "title": "Green Smoothie Bowl",
+    "image": "../../IMG/smoothie.jpeg",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": [
+      "1 banana",
+      "1 cup spinach",
+      "1/2 cup milk",
+      "1 tbsp honey"
+    ],
+    "steps": [
+      "Add all ingredients to blender",
+      "Blend until smooth",
+      "Pour into bowl",
+      "Add toppings"
+    ],
+    "video": "https://www.youtube.com/embed/6kK4xeMmlAI",
+    "videoTitle":"How to make Green Smoothie Bowl"
+  },
+  "beef-massaman-soup": {
+    "title": "Beef Massaman Moroccan Soup",
+    "image": "../IMG/foodpic31.jpg",
+    "info": "⏱ 45 min • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["Beef", "Coconut milk", "Potatoes", "Spices", "Onions"],
+    "steps": [
+      "Cook beef until tender",
+      "Add spices and onions",
+      "Pour in coconut milk",
+      "Add potatoes and simmer",
+      "Serve warm"
+    ],
+    "video": "https://www.youtube.com/embed/example1",
+    "videoTitle": "Beef Massaman Soup Recipe"
+  },
+  "tiramisu": {
+    "title": "Italian Tiramisu",
+    "image": "../IMG/foodpic25.jpg",
+    "info": "⏱ 25 min • 🍽 6 servings • ⭐ Easy",
+    "ingredients": ["Mascarpone", "Coffee", "Ladyfingers", "Cocoa powder"],
+    "steps": [
+      "Dip ladyfingers in coffee",
+      "Layer with mascarpone",
+      "Repeat layers",
+      "Dust with cocoa",
+      "Chill before serving"
+    ],
+    "video": "https://www.youtube.com/embed/example2",
+    "videoTitle": "Classic Italian Tiramisu"
+  },
+
+  "southern-fried-cabbage": {
+    "title": "Southern Fried Cabbage",
+    "image": "../IMG/foodpic29.jpg",
+    "info": "⏱ 20 min • 🍽 3 servings • ⭐ Easy",
+    "ingredients": ["Cabbage", "Onion", "Garlic", "Oil", "Spices"],
+    "steps": [
+      "Chop cabbage",
+      "Heat oil in pan",
+      "Add onions and garlic",
+      "Add cabbage and fry",
+      "Season and serve"
+    ],
+    "video": "https://www.youtube.com/embed/example3",
+    "videoTitle": "Southern Fried Cabbage Recipe"
+  },
+
+  "pancakes": {
+    "title": "Fluffy Pancakes",
+    "image": "../IMG/foodpic12.jpg",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Flour", "Milk", "Eggs", "Sugar", "Baking powder"],
+    "steps": [
+      "Mix dry ingredients",
+      "Add milk and eggs",
+      "Whisk until smooth",
+      "Pour on pan",
+      "Flip and cook both sides"
+    ],
+    "video": "https://www.youtube.com/embed/example4",
+    "videoTitle": "Fluffy Pancake Recipe"
+  },
+
+  "chocolate-cake": {
+    "title": "Chocolate Cake",
+    "image": "../IMG/foodpic24.jpg",
+    "info": "⏱ 40 min • 🍽 6 servings • ⭐ Medium",
+    "ingredients": ["Flour", "Cocoa powder", "Sugar", "Eggs", "Butter"],
+    "steps": [
+      "Mix dry ingredients",
+      "Add wet ingredients",
+      "Pour into pan",
+      "Bake for 30 minutes",
+      "Cool and serve"
+    ],
+    "video": "https://www.youtube.com/embed/example5",
+    "videoTitle": "Moist Chocolate Cake"
+  },
+
+  "cookies": {
+    "title": "Chocolate Chip Cookies",
+    "image": "../IMG/foodpic14.jpg",
+    "info": "⏱ 25 min • 🍽 12 cookies • ⭐ Easy",
+    "ingredients": ["Flour", "Butter", "Sugar", "Chocolate chips"],
+    "steps": [
+      "Mix ingredients",
+      "Scoop onto tray",
+      "Bake until golden",
+      "Cool and serve"
+    ],
+    "video": "https://www.youtube.com/embed/example6",
+    "videoTitle": "Chocolate Chip Cookies Recipe"
+  },
+
+  "apple-cider": {
+    "title": "Apple Pie Cider",
+    "image": "../IMG/foodpic20.jpg",
+    "info": "⏱ 20 min • 🍽 3 servings • ⭐ Easy",
+    "ingredients": ["Apples", "Cinnamon", "Sugar", "Water"],
+    "steps": [
+      "Boil apples",
+      "Add cinnamon and sugar",
+      "Simmer",
+      "Strain and serve"
+    ],
+    "video": "https://www.youtube.com/embed/example7",
+    "videoTitle": "Apple Cider Recipe"
+  },
+
+  "italian-pasta": {
+    "title": "Italian Pasta",
+    "image": "../IMG/pasta.jpg",
+    "info": "⏱ 25 min • 🍽 4 servings • ⭐ Easy",
+    "ingredients": ["Pasta", "Tomato sauce", "Garlic", "Olive oil"],
+    "steps": [
+      "Cook pasta",
+      "Prepare sauce",
+      "Mix together",
+      "Serve hot"
+    ],
+    "video": "https://www.youtube.com/embed/example8",
+    "videoTitle": "Italian Pasta Recipe"
+  },
+
+  "baked-oatmeal": {
+    "title": "Baked Oatmeal",
+    "image": "../IMG/bakedoat.jpg",
+    "info": "⏱ 30 min • 🍽 4 servings • ⭐ Easy",
+    "ingredients": ["Oats", "Milk", "Honey", "Fruits"],
+    "steps": [
+      "Mix ingredients",
+      "Pour into dish",
+      "Bake for 25 minutes",
+      "Serve warm"
+    ],
+    "video": "https://www.youtube.com/embed/example9",
+    "videoTitle": "Baked Oatmeal Recipe"
+  },
+
+  "avocado-toast": {
+    "title": "Avocado Toast Deluxe",
+    "image": "../IMG/toast.jpeg",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Bread", "Avocado", "Salt", "Egg"],
+    "steps": [
+      "Toast bread",
+      "Mash avocado",
+      "Spread on toast",
+      "Add toppings"
+    ],
+    "video": "https://www.youtube.com/embed/example10",
+    "videoTitle": "Avocado Toast Recipe"
+  },
+
+  "creamy-one-pot-pasta": {
+    "title": "One Pot Creamy Pasta",
+    "image": "../IMG/pasta.jpeg",
+    "info": "⏱ 20 min • 🍽 3 servings • ⭐ Easy",
+    "ingredients": ["Pasta", "Cream", "Garlic", "Cheese"],
+    "steps": [
+      "Cook pasta with cream",
+      "Add garlic",
+      "Stir in cheese",
+      "Serve hot"
+    ],
+    "video": "https://www.youtube.com/embed/example11",
+    "videoTitle": "Creamy One Pot Pasta"
+  },
+
+  "berry-cheesecake": {
+    "title": "Berry Cheesecake",
+    "image": "../IMG/cheesecake.jpeg",
+    "info": "⏱ 50 min • 🍽 6 servings • ⭐ Medium",
+    "ingredients": ["Cream cheese", "Berries", "Sugar", "Crust"],
+    "steps": [
+      "Prepare crust",
+      "Mix filling",
+      "Pour into crust",
+      "Bake",
+      "Chill before serving"
+    ],
+    "video": "https://www.youtube.com/embed/example12",
+    "videoTitle": "Berry Cheesecake Recipe"
+  },
+
+
+  "quinoa-salad": {
+    "title": "Quinoa and Veggies Salad",
+    "image": "../IMG/quinoa.jpeg",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Quinoa", "Vegetables", "Olive oil"],
+    "steps": [
+      "Cook quinoa",
+      "Chop veggies",
+      "Mix together",
+      "Serve fresh"
+    ],
+    "video": "https://www.youtube.com/embed/example14",
+    "videoTitle": "Quinoa Salad Recipe"
+  },
+
+  "overnight-oats": {
+    "title": "Overnight Oats with Berries",
+    "image": "../IMG/oats.jpeg",
+    "info": "⏱ 5 min + chill • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Oats", "Milk", "Berries", "Honey"],
+    "steps": [
+      "Mix ingredients",
+      "Refrigerate overnight",
+      "Serve chilled"
+    ],
+    "video": "https://www.youtube.com/embed/example15",
+    "videoTitle": "Overnight Oats Recipe"
+  },
+
+  "mediterranean-salad": {
+    "title": "Mediterranean Chickpea Salad",
+    "image": "../IMG/chick.jpeg",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Chickpeas", "Tomatoes", "Cucumber", "Olive oil"],
+    "steps": [
+      "Mix all ingredients",
+      "Season",
+      "Serve fresh"
+    ],
+    "video": "https://www.youtube.com/embed/example16",
+    "videoTitle": "Mediterranean Chickpea Salad"
+  },
+
+  "buddha-bowl": {
+    "title": "Rainbow Buddha Bowl",
+    "image": "../IMG/buddhabowl.jpeg",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Rice", "Veggies", "Chickpeas", "Sauce"],
+    "steps": [
+      "Cook rice",
+      "Prepare veggies",
+      "Assemble bowl",
+      "Add sauce"
+    ],
+    "video": "https://www.youtube.com/embed/example17",
+    "videoTitle": "Rainbow Buddha Bowl Recipe"
+  },
+  "avocado-chickpea-toast": {
+    "title": "Avocado and Chickpea Toast",
+    "image": "../IMG/toastpea.jpeg",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Bread", "Avocado", "Chickpeas", "Lemon juice", "Salt", "Pepper"],
+    "steps": [
+      "Toast the bread",
+      "Mash avocado with lemon juice, salt, and pepper",
+      "Mash chickpeas lightly",
+      "Spread avocado on toast",
+      "Top with chickpeas and serve"
+    ],
+    "video": "https://www.youtube.com/embed/example20",
+    "videoTitle": "Avocado and Chickpea Toast Recipe"
+  },
+  "southern-fried-cabbage-deluxe": {
+    "title": "Southern Fried Cabbage Deluxe",
+    "image": "../IMG/foodpic29.jpg",
+    "info": "⏱ 25 min • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["Cabbage", "Bacon (optional)", "Onion", "Garlic", "Spices"],
+    "steps": [
+      "Chop cabbage",
+      "Cook bacon if using",
+      "Sauté onion and garlic",
+      "Add cabbage and fry",
+      "Season and serve"
+    ],
+    "video": "https://www.youtube.com/embed/example18",
+    "videoTitle": "Southern Fried Cabbage Deluxe Recipe"
+  },
+
+  "italian-fried-potatoes": {
+    "title": "Italian Fried Potatoes",
+    "image": "../IMG/foodpic26.jpg",
+    "info": "⏱ 30 min • 🍽 3 servings • ⭐ Easy",
+    "ingredients": ["Potatoes", "Olive oil", "Rosemary", "Garlic", "Salt"],
+    "steps": [
+      "Peel and cut potatoes",
+      "Heat olive oil",
+      "Add garlic and rosemary",
+      "Fry potatoes until golden",
+      "Season and serve"
+    ],
+    "video": "https://www.youtube.com/embed/example19",
+    "videoTitle": "Italian Fried Potatoes Recipe"
+  },
+  "pancakes": {
+    "title": "Pancakes",
+    "image": "https://i.ytimg.com/vi/M2Vw9Q-Vdt0/maxresdefault.jpg",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["flour", "milk", "egg", "sugar"],
+    "steps": [
+      "Mix all ingredients in a bowl.",
+      "Heat a non-stick pan.",
+      "Pour batter to form pancakes.",
+      "Cook until golden on both sides.",
+      "Serve warm with syrup or fruits."
+    ],
+    "video": "https://www.youtube.com/embed/example1",
+    "videoTitle": "Pancakes Recipe"
+  },
+  "scrambled-eggs": {
+    "title": "Scrambled Eggs",
+    "image": "https://i.pinimg.com/736x/56/69/22/5669220e119a9c569ad2dd1dca63943d.jpg",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["egg", "butter", "milk", "salt"],
+    "steps": [
+      "Crack eggs into a bowl and whisk with milk and salt.",
+      "Melt butter in a pan over medium heat.",
+      "Pour eggs and cook gently, stirring frequently.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example2",
+    "videoTitle": "Scrambled Eggs Recipe"
+  },
+  "french-toast": {
+    "title": "French Toast",
+    "image": "https://i.ytimg.com/vi/yLMLlyRwknY/maxresdefault.jpg",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["bread", "egg", "milk", "cinnamon"],
+    "steps": [
+      "Whisk eggs, milk, and cinnamon.",
+      "Dip bread slices in the mixture.",
+      "Cook on a greased pan until golden.",
+      "Serve with syrup or fruits."
+    ],
+    "video": "https://www.youtube.com/embed/example3",
+    "videoTitle": "French Toast Recipe"
+  },
+  "omelette": {
+    "title": "Omelette",
+    "image": "https://i.ytimg.com/vi/V0ZdqdXjmWw/hqdefault.jpg",
+    "info": "⏱ 10 min • 🍽 1–2 servings • ⭐ Easy",
+    "ingredients": ["egg", "cheese", "onion", "pepper"],
+    "steps": [
+      "Beat eggs and season with salt and pepper.",
+      "Sauté onions and peppers in a pan.",
+      "Pour eggs over vegetables and cook.",
+      "Sprinkle cheese on top and fold omelette.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example4",
+    "videoTitle": "Omelette Recipe"
+  },
+  "fruit-salad": {
+    "title": "Fruit Salad",
+    "image": "https://avatars.mds.yandex.net/i?id=d15baf7ccee99f746c7d6a97deedcfe8c4d68bdf-5221501-images-thumbs&n=13",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["apple", "banana", "orange", "grapes"],
+    "steps": [
+      "Wash and chop all fruits.",
+      "Mix them in a bowl.",
+      "Serve fresh."
+    ],
+    "video": "https://www.youtube.com/embed/example5",
+    "videoTitle": "Fruit Salad Recipe"
+  },
+  "avocado-toast": {
+    "title": "Avocado Toast",
+    "image": "https://i.pinimg.com/736x/40/c9/6d/40c96d4016f5e7bbd52910952bb10b0b.jpg",
+    "info": "⏱ 10 min • 🍽 1–2 servings • ⭐ Easy",
+    "ingredients": ["bread", "avocado", "salt", "pepper"],
+    "steps": [
+      "Toast the bread slices.",
+      "Mash avocado and season with salt and pepper.",
+      "Spread avocado on toast.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example6",
+    "videoTitle": "Avocado Toast Recipe"
+  },
+  "granola-bowl": {
+    "title": "Granola Bowl",
+    "image": "https://i.pinimg.com/736x/9f/b1/6c/9fb16cbae092866ea1a60aade722ebe3.jpg",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["oats", "honey", "milk", "berries"],
+    "steps": [
+      "Place oats in a bowl.",
+      "Add milk and honey.",
+      "Top with fresh berries.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example7",
+    "videoTitle": "Granola Bowl Recipe"
+  },
+  "bagel-with-cream-cheese": {
+    "title": "Bagel with Cream Cheese",
+    "image": "https://avatars.mds.yandex.net/i?id=72017e5bde8bd7921b301c84ec01a1233a7d9fbf-9231626-images-thumbs&n=13",
+    "info": "⏱ 5 min • 🍽 1–2 servings • ⭐ Easy",
+    "ingredients": ["bagel", "cream cheese", "butter", "salt"],
+    "steps": [
+      "Toast the bagel halves.",
+      "Spread cream cheese evenly.",
+      "Add butter and sprinkle a pinch of salt if desired.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example8",
+    "videoTitle": "Bagel with Cream Cheese Recipe"
+  },
+  "smoothie": {
+    "title": "Smoothie",
+    "image": "https://www.dole.com/sites/default/files/media/dole-blueberry-ginger-smoothie-52.jpg",
+    "info": "⏱ 5 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["banana", "milk", "honey", "yogurt"],
+    "steps": [
+      "Combine all ingredients in a blender.",
+      "Blend until smooth.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example9",
+    "videoTitle": "Smoothie Recipe"
+  },
+  "breakfast-burrito": {
+    "title": "Breakfast Burrito",
+    "image": "https://i.pinimg.com/736x/50/8a/56/508a56b44197bd49c90d85a21cad2a6e.jpg",
+    "info": "⏱ 15 min • 🍽 1–2 servings • ⭐ Easy",
+    "ingredients": ["tortilla", "egg", "cheese", "beans"],
+    "steps": [
+      "Cook eggs and beans.",
+      "Warm tortilla and fill with eggs, beans, and cheese.",
+      "Roll burrito and serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example10",
+    "videoTitle": "Breakfast Burrito Recipe"
+  },
+  "spaghetti-bolognese": {
+    "title": "Spaghetti Bolognese",
+    "image": "https://i.ytimg.com/vi/ydDhx9dwk9I/maxresdefault.jpg",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["spaghetti", "tomato", "beef", "onion"],
+    "steps": [
+      "Cook spaghetti according to package instructions.",
+      "Prepare beef sauce with tomato and onion.",
+      "Mix spaghetti with sauce.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example11",
+    "videoTitle": "Spaghetti Bolognese Recipe"
+  },
+  "grilled-chicken": {
+    "title": "Grilled Chicken",
+    "image": "https://i.ytimg.com/vi/TasbGtsA5RU/maxresdefault.jpg",
+    "info": "⏱ 35 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["chicken", "olive oil", "garlic", "lemon"],
+    "steps": [
+      "Marinate chicken with olive oil, garlic, and lemon.",
+      "Grill until cooked through.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example12",
+    "videoTitle": "Grilled Chicken Recipe"
+  },
+  "beef-stir-fry": {
+    "title": "Beef Stir Fry",
+    "image": "https://i.ytimg.com/vi/tU4jnjVfqbM/maxresdefault.jpg",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["beef", "soy sauce", "broccoli", "carrot"],
+    "steps": [
+      "Slice beef and vegetables.",
+      "Stir fry beef until brown.",
+      "Add vegetables and soy sauce.",
+      "Cook 5–7 minutes and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example13",
+    "videoTitle": "Beef Stir Fry Recipe"
+  },
+  "vegetable-curry": {
+    "title": "Vegetable Curry",
+    "image": "https://i.ytimg.com/vi/O0n3f24NPOU/maxresdefault.jpg",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["potato", "carrot", "peas", "coconut milk"],
+    "steps": [
+      "Cook vegetables in coconut milk.",
+      "Simmer 20 minutes.",
+      "Season to taste.",
+      "Serve with rice."
+    ],
+    "video": "https://www.youtube.com/embed/example14",
+    "videoTitle": "Vegetable Curry Recipe"
+  },
+  "fish-tacos": {
+    "title": "Fish Tacos",
+    "image": "https://s.yimg.com/ny/api/res/1.2/BovxTTL_GXRMLejFQrfaXw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUzOTtjZj13ZWJw/https://media.zenfs.com/en/tasting_table_543/82bdc1e07068b7030f5644723b7bf290",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["fish", "tortilla", "cabbage", "salsa"],
+    "steps": [
+      "Cook fish.",
+      "Warm tortillas.",
+      "Fill tortillas with fish, cabbage, and salsa.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example15",
+    "videoTitle": "Fish Tacos Recipe"
+  },
+  "chicken-alfredo": {
+    "title": "Chicken Alfredo",
+    "image": "https://i.ytimg.com/vi/sE45HxG5yUk/maxresdefault.jpg",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["pasta", "chicken", "cream", "parmesan"],
+    "steps": [
+      "Cook pasta.",
+      "Cook chicken in a pan.",
+      "Add cream and parmesan to chicken.",
+      "Mix with pasta and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example16",
+    "videoTitle": "Chicken Alfredo Recipe"
+  },
+  "stuffed-peppers": {
+    "title": "Stuffed Peppers",
+    "image": "https://avatars.mds.yandex.net/i?id=7aa2997a3f9bac7327118e407126a925d1a3a24e-12420613-images-thumbs&n=13",
+    "info": "⏱ 45 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["bell pepper", "rice", "beef", "tomato"],
+    "steps": [
+      "Cook rice and beef.",
+      "Mix with tomato sauce.",
+      "Stuff mixture into peppers.",
+      "Bake 20–25 minutes.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example17",
+    "videoTitle": "Stuffed Peppers Recipe"
+  },
+  "lasagna": {
+    "title": "Lasagna",
+    "image": "https://s0.rbk.ru/v6_top_pics/media/img/0/32/347582717452320.webp",
+    "info": "⏱ 1 hr • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["pasta", "beef", "tomato", "cheese"],
+    "steps": [
+      "Layer pasta, beef sauce, and cheese.",
+      "Repeat layers and top with cheese.",
+      "Bake at 180°C for 35–40 minutes.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example18",
+    "videoTitle": "Lasagna Recipe"
+  },
+  "shrimp-scampi": {
+    "title": "Shrimp Scampi",
+    "image": "https://i.ytimg.com/vi/hagJA_HG5oI/maxresdefault.jpg",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["shrimp", "garlic", "butter", "lemon"],
+    "steps": [
+      "Sauté garlic in butter.",
+      "Add shrimp and cook until pink.",
+      "Add lemon juice and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example19",
+    "videoTitle": "Shrimp Scampi Recipe"
+  },
+  "veggie-burger": {
+    "title": "Veggie Burger",
+    "image": "https://amur.info/wp-content/uploads/2024/07/vegetarianskii_burger_master-klass-510146-1.jpg",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["bun", "veggie patty", "lettuce", "tomato"],
+    "steps": [
+      "Cook veggie patty.",
+      "Toast bun.",
+      "Assemble burger.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example20",
+    "videoTitle": "Veggie Burger Recipe"
+  },
+  "dark-chocolate-cake": {
+    "title": "Chocolate Cake",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 45 min • 🍽 8 servings • ⭐ Medium",
+    "ingredients": ["1 1/2 cups flour", "3/4 cup cocoa powder", "1 cup sugar", "2 eggs", "1/2 cup butter"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Mix flour, cocoa, and sugar in a bowl.",
+      "Add eggs and melted butter, stir until smooth.",
+      "Pour into a greased baking pan.",
+      "Bake for 35–40 minutes.",
+      "Cool and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example1",
+    "videoTitle": "Chocolate Cake Recipe"
+  },
+  "cheesecake": {
+    "title": "Cheesecake",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr 30 min • 🍽 8 servings • ⭐ Medium",
+    "ingredients": ["2 cups cream cheese", "1 cup sugar", "2 eggs", "1 cup crust"],
+    "steps": [
+      "Preheat oven to 160°C (320°F).",
+      "Beat cream cheese and sugar until smooth.",
+      "Add eggs one at a time.",
+      "Pour over crust in baking pan.",
+      "Bake for 1 hour.",
+      "Cool and refrigerate before serving."
+    ],
+    "video": "https://www.youtube.com/embed/example2",
+    "videoTitle": "Classic Cheesecake Recipe"
+  },
+  "apple-pie": {
+    "title": "Apple Pie",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr • 🍽 6 servings • ⭐ Medium",
+    "ingredients": ["4 apples, sliced", "2 cups flour", "1 cup sugar", "1/2 cup butter"],
+    "steps": [
+      "Preheat oven to 190°C (375°F).",
+      "Prepare pie crust with flour and butter.",
+      "Mix sliced apples with sugar.",
+      "Place apples in crust and cover with top crust.",
+      "Bake for 45–50 minutes until golden.",
+      "Cool before serving."
+    ],
+    "video": "https://www.youtube.com/embed/example3",
+    "videoTitle": "Apple Pie Recipe"
+  },
+  "brownies": {
+    "title": "Brownies",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 40 min • 🍽 6 servings • ⭐ Easy",
+    "ingredients": ["1 cup flour", "1/2 cup cocoa", "1/2 cup butter", "1 cup sugar"],
+    "steps": [
+      "Preheat oven to 175°C (350°F).",
+      "Melt butter and mix with cocoa and sugar.",
+      "Add flour and mix until smooth.",
+      "Pour into greased pan.",
+      "Bake for 25–30 minutes.",
+      "Cool, cut, and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example4",
+    "videoTitle": "Easy Brownies Recipe"
+  },
+  "ice-cream-sundae": {
+    "title": "Ice Cream Sundae",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["2 scoops ice cream", "Chocolate syrup", "Nuts", "Whipped cream"],
+    "steps": [
+      "Scoop ice cream into a bowl.",
+      "Drizzle chocolate syrup over ice cream.",
+      "Sprinkle nuts on top.",
+      "Add whipped cream.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example5",
+    "videoTitle": "Ice Cream Sundae Recipe"
+  },
+  "lemon-tart": {
+    "title": "Lemon Tart",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 50 min • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["1 cup flour", "1/2 cup sugar", "1/2 cup butter", "2 lemons"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Prepare tart crust with flour and butter.",
+      "Mix lemon juice with sugar and eggs.",
+      "Pour filling into crust.",
+      "Bake for 25–30 minutes.",
+      "Cool and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example6",
+    "videoTitle": "Lemon Tart Recipe"
+  },
+  "nutella-tiramisu": {
+    "title": "Tiramisu",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr 15 min • 🍽 6 servings • ⭐ Medium",
+    "ingredients": ["1 cup mascarpone", "1/2 cup coffee", "Ladyfingers", "Cocoa powder"],
+    "steps": [
+      "Dip ladyfingers in coffee.",
+      "Layer in dish and spread mascarpone mixture on top.",
+      "Repeat layers.",
+      "Sprinkle cocoa powder.",
+      "Chill for 1–2 hours.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example7",
+    "videoTitle": "Tiramisu Recipe"
+  },
+  "pecan-pie": {
+    "title": "Pecan Pie",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr • 🍽 6 servings • ⭐ Medium",
+    "ingredients": ["1 cup pecans", "2 cups flour", "1 cup sugar", "1/2 cup butter"],
+    "steps": [
+      "Preheat oven to 175°C (350°F).",
+      "Prepare pie crust with flour and butter.",
+      "Mix pecans with sugar and eggs.",
+      "Pour filling into crust.",
+      "Bake for 45–50 minutes.",
+      "Cool before serving."
+    ],
+    "video": "https://www.youtube.com/embed/example8",
+    "videoTitle": "Pecan Pie Recipe"
+  },
+  "creme-brulee": {
+    "title": "Creme Brulee",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["2 cups cream", "2 eggs", "1/2 cup sugar", "1 tsp vanilla"],
+    "steps": [
+      "Preheat oven to 160°C (320°F).",
+      "Heat cream with vanilla until warm.",
+      "Whisk eggs with sugar.",
+      "Slowly mix in cream.",
+      "Pour into ramekins and bake in a water bath for 40–45 minutes.",
+      "Cool and sprinkle sugar on top, then torch until caramelized."
+    ],
+    "video": "https://www.youtube.com/embed/example9",
+    "videoTitle": "Creme Brulee Recipe"
+  },
+  "chocolate-mousse": {
+    "title": "Chocolate Mousse",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["1 cup chocolate", "1/2 cup cream", "2 eggs", "1/4 cup sugar"],
+    "steps": [
+      "Melt chocolate and let it cool slightly.",
+      "Whip cream until soft peaks form.",
+      "Beat eggs with sugar until fluffy.",
+      "Fold chocolate into eggs, then fold in whipped cream.",
+      "Chill for at least 30 minutes before serving."
+    ],
+    "video": "https://www.youtube.com/embed/example10",
+    "videoTitle": "Chocolate Mousse Recipe"
+  },
+  "veggie-wrap": {
+    "title": "Veggie Wrap",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 15 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["1 tortilla", "Lettuce", "Tomato slices", "Cheese slices"],
+    "steps": [
+      "Lay tortilla flat on a plate.",
+      "Place lettuce and tomato slices in the center.",
+      "Add cheese slices on top.",
+      "Roll the tortilla tightly.",
+      "Slice in half and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example11",
+    "videoTitle": "Veggie Wrap Recipe"
+  },
+  "grilled-cheese-sandwich": {
+    "title": "Grilled Cheese Sandwich",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["2 slices bread", "Cheese", "Butter", "Tomato slices"],
+    "steps": [
+      "Butter one side of each bread slice.",
+      "Place cheese and tomato between slices, buttered sides out.",
+      "Heat a pan over medium heat.",
+      "Grill sandwich until golden brown on both sides.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example12",
+    "videoTitle": "Grilled Cheese Sandwich Recipe"
+  },
+  "caesar-salad": {
+    "title": "Caesar Salad",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Lettuce", "Croutons", "Parmesan cheese", "Dressing"],
+    "steps": [
+      "Wash and chop lettuce.",
+      "Add croutons and Parmesan cheese.",
+      "Drizzle dressing over the salad.",
+      "Toss gently to combine.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example13",
+    "videoTitle": "Caesar Salad Recipe"
+  },
+  "chicken-salad": {
+    "title": "Chicken Salad",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Cooked chicken", "Lettuce", "Tomato slices", "Dressing"],
+    "steps": [
+      "Chop cooked chicken into bite-sized pieces.",
+      "Mix chicken with lettuce and tomato.",
+      "Add dressing and toss.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example14",
+    "videoTitle": "Chicken Salad Recipe"
+  },
+  "blt-sandwich": {
+    "title": "BLT Sandwich",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 15 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Bread slices", "Bacon", "Lettuce", "Tomato slices"],
+    "steps": [
+      "Cook bacon until crispy.",
+      "Toast bread slices.",
+      "Layer bacon, lettuce, and tomato on bread.",
+      "Top with second slice and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example15",
+    "videoTitle": "BLT Sandwich Recipe"
+  },
+  "quiche": {
+    "title": "Quiche",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 45 min • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["Eggs", "Cream", "Cheese", "Spinach"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Whisk eggs and cream together.",
+      "Add cheese and spinach.",
+      "Pour into prepared pie crust.",
+      "Bake for 35–40 minutes until set.",
+      "Cool slightly before serving."
+    ],
+    "video": "https://www.youtube.com/embed/example16",
+    "videoTitle": "Quiche Recipe"
+  },
+  "hummus-veggies": {
+    "title": "Hummus & Veggies",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Chickpeas", "Tahini", "Lemon", "Olive oil"],
+    "steps": [
+      "Blend chickpeas with tahini, lemon juice, and olive oil.",
+      "Cut vegetables into sticks.",
+      "Serve hummus with vegetable sticks."
+    ],
+    "video": "https://www.youtube.com/embed/example17",
+    "videoTitle": "Hummus & Veggies Recipe"
+  },
+  "tuna-salad": {
+    "title": "Tuna Salad",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Canned tuna", "Mayonnaise", "Lettuce", "Tomato slices"],
+    "steps": [
+      "Drain tuna and place in a bowl.",
+      "Mix with mayonnaise.",
+      "Add chopped lettuce and tomato.",
+      "Toss to combine.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example18",
+    "videoTitle": "Tuna Salad Recipe"
+  },
+  "caprese-salad": {
+    "title": "Caprese Salad",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tomato slices", "Mozzarella", "Basil", "Olive oil"],
+    "steps": [
+      "Layer tomato slices and mozzarella.",
+      "Add fresh basil leaves.",
+      "Drizzle with olive oil.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example19",
+    "videoTitle": "Caprese Salad Recipe"
+  },
+  
+  "nachos": {
+    "title": "Nachos",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tortilla chips", "Cheese", "Salsa", "Jalapeno"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Spread tortilla chips on a baking tray.",
+      "Sprinkle cheese, salsa, and jalapenos on top.",
+      "Bake for 5–10 minutes until cheese melts.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example20",
+    "videoTitle": "Nachos Recipe"
+  },
+  "popcorn": {
+    "title": "Popcorn",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Corn kernels", "Butter", "Salt"],
+    "steps": [
+      "Heat butter in a large pot.",
+      "Add corn kernels and cover with lid.",
+      "Shake pot occasionally until popping stops.",
+      "Season with salt and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example21",
+    "videoTitle": "Popcorn Recipe"
+  },
+  "pretzels": {
+    "title": "Pretzels",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr • 🍽 6 servings • ⭐ Medium",
+    "ingredients": ["Flour", "Salt", "Water", "Yeast"],
+    "steps": [
+      "Preheat oven to 220°C (425°F).",
+      "Mix flour, yeast, water, and salt to form dough.",
+      "Shape dough into pretzels.",
+      "Boil briefly in water with baking soda.",
+      "Bake for 12–15 minutes until golden.",
+      "Cool and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example22",
+    "videoTitle": "Pretzels Recipe"
+  },
+  "chips-salsa": {
+    "title": "Chips & Salsa",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Potato chips", "Salsa"],
+    "steps": [
+      "Place chips on a plate.",
+      "Pour salsa into a small bowl.",
+      "Serve chips with salsa."
+    ],
+    "video": "https://www.youtube.com/embed/example23",
+    "videoTitle": "Chips & Salsa Recipe"
+  },
+  "trail-mix": {
+    "title": "Trail Mix",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 4 servings • ⭐ Easy",
+    "ingredients": ["Nuts", "Raisins", "Chocolate chips", "Seeds"],
+    "steps": [
+      "Mix all ingredients in a bowl.",
+      "Store in an airtight container.",
+      "Serve as a snack."
+    ],
+    "video": "https://www.youtube.com/embed/example24",
+    "videoTitle": "Trail Mix Recipe"
+  },
+  "fruit-cups": {
+    "title": "Fruit Cups",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Apple", "Orange", "Grapes", "Banana"],
+    "steps": [
+      "Wash and cut fruits into bite-sized pieces.",
+      "Mix in a bowl.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example25",
+    "videoTitle": "Fruit Cups Recipe"
+  },
+  "energy-bars": {
+    "title": "Energy Bars",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 6 bars • ⭐ Easy",
+    "ingredients": ["Oats", "Honey", "Nuts", "Dates"],
+    "steps": [
+      "Preheat oven to 175°C (350°F).",
+      "Mix oats, chopped nuts, and dates.",
+      "Add honey and combine.",
+      "Press mixture into a baking tray.",
+      "Bake for 15 minutes.",
+      "Cool and cut into bars."
+    ],
+    "video": "https://www.youtube.com/embed/example26",
+    "videoTitle": "Energy Bars Recipe"
+  },
+  "veggie-chips": {
+    "title": "Veggie Chips",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Carrot", "Beetroot", "Sweet potato", "Salt"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Slice vegetables thinly.",
+      "Toss with a little salt and olive oil.",
+      "Spread on a baking sheet.",
+      "Bake for 15–20 minutes until crisp.",
+      "Cool and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example27",
+    "videoTitle": "Veggie Chips Recipe"
+  },
+  "cheese-sticks": {
+    "title": "Cheese Sticks",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 4 servings • ⭐ Easy",
+    "ingredients": ["Cheese", "Bread", "Egg", "Flour"],
+    "steps": [
+      "Cut cheese into sticks.",
+      "Coat with flour, then egg.",
+      "Dip in breadcrumbs if desired.",
+      "Fry in hot oil until golden.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example28",
+    "videoTitle": "Cheese Sticks Recipe"
+  },
+  "mango-smoothie": {
+    "title": "Mango Smoothie",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Mango", "Yogurt", "Honey", "Milk"],
+    "steps": [
+      "Peel and chop mango.",
+      "Add mango, yogurt, honey, and milk to a blender.",
+      "Blend until smooth.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example29",
+    "videoTitle": "Mango Smoothie Recipe"
+  },
+  "Orange-juice": {
+    "title": "Orange Juice",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Oranges", "Water", "Sugar"],
+    "steps": [
+      "Squeeze fresh oranges to extract juice.",
+      "Add water and sugar to taste.",
+      "Stir well and serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example30",
+    "videoTitle": "Orange Juice Recipe"
+  },
+  "Apple-juice": {
+    "title": "Apple Juice",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Apples", "Water", "Sugar"],
+    "steps": [
+      "Peel and chop apples.",
+      "Blend apples with water.",
+      "Strain if desired.",
+      "Add sugar to taste.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example31",
+    "videoTitle": "Apple Juice Recipe"
+  },
+  "iced-coffee": {
+    "title": "Iced Coffee",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Coffee", "Milk", "Ice", "Sugar"],
+    "steps": [
+      "Brew coffee and let it cool.",
+      "Pour coffee over ice.",
+      "Add milk and sugar to taste.",
+      "Stir and serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example32",
+    "videoTitle": "Iced Coffee Recipe"
+  },
+  "watermelon-juice": {
+    "title": "Watermelon Juice",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Watermelon", "Sugar", "Water"],
+    "steps": [
+      "Remove seeds and chop watermelon.",
+      "Blend with water.",
+      "Add sugar to taste.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example34",
+    "videoTitle": "Watermelon Juice Recipe"
+  },
+  "lemonade": {
+    "title": "Lemonade",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Lemon", "Water", "Sugar", "Ice"],
+    "steps": [
+      "Squeeze lemons to extract juice.",
+      "Mix juice with water and sugar.",
+      "Add ice cubes.",
+      "Stir and serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example35",
+    "videoTitle": "Lemonade Recipe"
+  },
+  "green-tea": {
+    "title": "Green Tea",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Green tea leaves", "Water", "Honey"],
+    "steps": [
+      "Boil water.",
+      "Steep green tea leaves for 2–3 minutes.",
+      "Add honey if desired.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example36",
+    "videoTitle": "Green Tea Recipe"
+  },
+  "herbal-tea": {
+    "title": "Herbal Tea",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Herbs", "Water", "Honey"],
+    "steps": [
+      "Boil water.",
+      "Add herbs and steep for 5 minutes.",
+      "Add honey if desired.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example37",
+    "videoTitle": "Herbal Tea Recipe"
+  },
+  "chai-latte": {
+    "title": "Chai Latte",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Tea", "Milk", "Spices", "Sugar"],
+    "steps": [
+      "Boil water and add tea and spices.",
+      "Simmer for 5 minutes.",
+      "Add milk and sugar.",
+      "Stir and serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example38",
+    "videoTitle": "Chai Latte Recipe"
+  },
+  "vegan-curry": {
+    "title": "Vegan Curry",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Chickpeas", "Coconut milk", "Tomato", "Spinach"],
+    "steps": [
+      "Heat oil in a pan.",
+      "Add chopped tomatoes and cook for 5 minutes.",
+      "Add chickpeas and coconut milk.",
+      "Simmer for 10 minutes.",
+      "Add spinach and cook until wilted.",
+      "Serve hot with rice."
+    ],
+    "video": "https://www.youtube.com/embed/example39",
+    "videoTitle": "Vegan Curry Recipe"
+  },
+  "vegan-pancakes": {
+    "title": "Vegan Pancakes",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Flour", "Almond milk", "Banana", "Maple syrup"],
+    "steps": [
+      "Mash the banana.",
+      "Mix banana, flour, and almond milk to form batter.",
+      "Heat a non-stick pan and pour batter.",
+      "Cook until bubbles appear, flip, and cook other side.",
+      "Serve with maple syrup."
+    ],
+    "video": "https://www.youtube.com/embed/example40",
+    "videoTitle": "Vegan Pancakes Recipe"
+  },
+  "vegan-brownies": {
+    "title": "Vegan Brownies",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 35 min • 🍽 6 servings • ⭐ Medium",
+    "ingredients": ["Flour", "Cocoa", "Apple sauce", "Sugar"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Mix flour, cocoa, sugar, and apple sauce.",
+      "Pour into a greased baking tray.",
+      "Bake for 25–30 minutes.",
+      "Cool and cut into squares."
+    ],
+    "video": "https://www.youtube.com/embed/example41",
+    "videoTitle": "Vegan Brownies Recipe"
+  },
+  "vegan-tacos": {
+    "title": "Vegan Tacos",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tortilla", "Beans", "Lettuce", "Tomato"],
+    "steps": [
+      "Warm the tortillas.",
+      "Mash and season beans.",
+      "Fill tortillas with beans, lettuce, and tomato.",
+      "Serve with salsa if desired."
+    ],
+    "video": "https://www.youtube.com/embed/example42",
+    "videoTitle": "Vegan Tacos Recipe"
+  },
+  "vegan-burger": {
+    "title": "Vegan Burger",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Bun", "Veggie patty", "Lettuce", "Tomato"],
+    "steps": [
+      "Cook veggie patty according to instructions.",
+      "Toast the bun lightly.",
+      "Assemble burger with lettuce, tomato, and patty.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example43",
+    "videoTitle": "Vegan Burger Recipe"
+  },
+  "vegan-stir-fry": {
+    "title": "Vegan Stir Fry",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tofu", "Broccoli", "Carrot", "Soy sauce"],
+    "steps": [
+      "Cut tofu into cubes.",
+      "Stir fry tofu until golden.",
+      "Add vegetables and stir fry for 5–7 minutes.",
+      "Add soy sauce and cook 2 more minutes.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example44",
+    "videoTitle": "Vegan Stir Fry Recipe"
+  },
+  "vegan-salad": {
+    "title": "Vegan Salad",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Lettuce", "Tomato", "Cucumber", "Avocado"],
+    "steps": [
+      "Wash and chop all vegetables.",
+      "Mix in a bowl.",
+      "Add olive oil or dressing if desired.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example45",
+    "videoTitle": "Vegan Salad Recipe"
+  },
+  "vegan-soup": {
+    "title": "Vegan Soup",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Lentils", "Carrot", "Onion", "Celery"],
+    "steps": [
+      "Chop all vegetables.",
+      "Cook lentils with water until soft.",
+      "Add vegetables and simmer for 10–15 minutes.",
+      "Season with salt and pepper.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example46",
+    "videoTitle": "Vegan Soup Recipe"
+  },
+  "vegan-wrap": {
+    "title": "Vegan Wrap",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tortilla", "Hummus", "Lettuce", "Tomato"],
+    "steps": [
+      "Spread hummus on the tortilla.",
+      "Add lettuce and tomato.",
+      "Roll tightly and cut in half.",
+      "Serve fresh."
+    ],
+    "video": "https://www.youtube.com/embed/example47",
+    "videoTitle": "Vegan Wrap Recipe"
+  },
+  "vegan-smoothie": {
+    "title": "Vegan Smoothie",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Banana", "Spinach", "Almond milk", "Honey"],
+    "steps": [
+      "Wash spinach and peel banana.",
+      "Add spinach, banana, almond milk, and honey to blender.",
+      "Blend until smooth.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example48",
+    "videoTitle": "Vegan Smoothie Recipe"
+  },
+  "vegetarian-pizza": {
+    "title": "Vegetarian Pizza",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 40 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Dough", "Tomato", "Cheese", "Bell pepper"],
+    "steps": [
+      "Preheat oven to 220°C (425°F).",
+      "Spread tomato sauce on dough.",
+      "Add cheese and vegetables.",
+      "Bake for 15–20 minutes until golden.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example49",
+    "videoTitle": "Vegetarian Pizza Recipe"
+  },
+  "vegetarian-lasagna": {
+    "title": "Vegetarian Lasagna",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["Pasta", "Tomato", "Cheese", "Spinach"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Layer pasta sheets, tomato sauce, cheese, and spinach.",
+      "Repeat layers and top with cheese.",
+      "Bake for 35–40 minutes.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example50",
+    "videoTitle": "Vegetarian Lasagna Recipe"
+  },
+  "vegetarian-burger": {
+    "title": "Vegetarian Burger",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Bun", "Veggie patty", "Lettuce", "Tomato"],
+    "steps": [
+      "Cook veggie patty according to instructions.",
+      "Toast the bun lightly.",
+      "Assemble burger with lettuce, tomato, and patty.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example51",
+    "videoTitle": "Vegetarian Burger Recipe"
+  },
+  "vegetarian-pasta": {
+    "title": "Vegetarian Pasta",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Pasta", "Tomato", "Cheese", "Mushroom"],
+    "steps": [
+      "Boil pasta until al dente.",
+      "Sauté mushrooms and tomato in olive oil.",
+      "Mix pasta with sautéed vegetables.",
+      "Add cheese and stir.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example52",
+    "videoTitle": "Vegetarian Pasta Recipe"
+  },
+  "vegetarian-quiche": {
+    "title": "Vegetarian Quiche",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 45 min • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["Egg", "Cheese", "Spinach", "Cream"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Mix eggs, cheese, cream, and spinach.",
+      "Pour mixture into pastry shell.",
+      "Bake for 35–40 minutes until set.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example53",
+    "videoTitle": "Vegetarian Quiche Recipe"
+  },
+  "vegetable-stir-fry": {
+    "title": "Vegetable Stir Fry",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Broccoli", "Carrot", "Pepper", "Soy sauce"],
+    "steps": [
+      "Heat oil in a pan.",
+      "Add vegetables and stir fry for 5–7 minutes.",
+      "Add soy sauce and cook 2 more minutes.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example54",
+    "videoTitle": "Vegetable Stir Fry Recipe"
+  },
+  "vegetable-soup": {
+    "title": "Vegetable Soup",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Carrot", "Potato", "Peas", "Celery"],
+    "steps": [
+      "Chop all vegetables.",
+      "Boil vegetables in water until tender.",
+      "Season with salt and pepper.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example55",
+    "videoTitle": "Vegetable Soup Recipe"
+  },
+  "Caprese-salad": {
+    "title": "Caprese Salad",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tomato", "Mozzarella", "Basil", "Olive oil"],
+    "steps": [
+      "Slice tomatoes and mozzarella.",
+      "Layer tomato, mozzarella, and basil leaves.",
+      "Drizzle with olive oil.",
+      "Serve fresh."
+    ],
+    "video": "https://www.youtube.com/embed/example56",
+    "videoTitle": "Caprese Salad Recipe"
+  },
+  "cheese-sandwich": {
+    "title": "Cheese Sandwich",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Bread", "Cheese", "Butter", "Tomato"],
+    "steps": [
+      "Butter the bread slices.",
+      "Add cheese and tomato slices.",
+      "Toast if desired.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example57",
+    "videoTitle": "Cheese Sandwich Recipe"
+  },
+  "nachos-snack": {
+    "title": "Nachos",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tortilla chips", "Cheese", "Salsa", "Jalapeno"],
+    "steps": [
+      "Preheat oven to 180°C (350°F).",
+      "Spread tortilla chips on a tray.",
+      "Sprinkle cheese, salsa, and jalapenos.",
+      "Bake for 5–10 minutes until cheese melts.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example58",
+    "videoTitle": "Nachos Recipe"
+  },
+  "popcorn-snack": {
+    "title": "Popcorn",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Corn", "Butter", "Salt"],
+    "steps": [
+      "Heat butter in a pot.",
+      "Add corn and cover with lid.",
+      "Shake until popping stops.",
+      "Season with salt and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example59",
+    "videoTitle": "Popcorn Recipe"
+  },
+  "trail-mix-snack": {
+    "title": "Trail Mix",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 4 servings • ⭐ Easy",
+    "ingredients": ["Nuts", "Raisins", "Chocolate", "Seeds"],
+    "steps": [
+      "Mix all ingredients in a bowl.",
+      "Store in airtight container.",
+      "Serve as a snack."
+    ],
+    "video": "https://www.youtube.com/embed/example60",
+    "videoTitle": "Trail Mix Recipe"
+  },
+  "orange-juice": {
+    "title": "Orange Juice",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Orange", "Water", "Sugar"],
+    "steps": [
+      "Peel and segment oranges.",
+      "Blend oranges with water and sugar.",
+      "Strain if desired.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example62",
+    "videoTitle": "Orange Juice Recipe"
+  },
+  "apple-juice": {
+    "title": "Apple Juice",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Apple", "Water", "Sugar"],
+    "steps": [
+      "Core and chop apples.",
+      "Blend with water and sugar.",
+      "Strain to remove pulp if desired.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example63",
+    "videoTitle": "Apple Juice Recipe"
+  },
+  "iced-coffee": {
+    "title": "Iced Coffee",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Coffee", "Milk", "Ice", "Sugar"],
+    "steps": [
+      "Brew coffee and let it cool.",
+      "Pour coffee over ice.",
+      "Add milk and sugar to taste.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example64",
+    "videoTitle": "Iced Coffee Recipe"
+  },
+  "berry-smoothie": {
+    "title": "Berry Smoothie",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Strawberry", "Blueberry", "Yogurt", "Honey"],
+    "steps": [
+      "Wash berries.",
+      "Add berries, yogurt, and honey to a blender.",
+      "Blend until smooth.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example65",
+    "videoTitle": "Berry Smoothie Recipe"
+  },
+  "watermelon-juice": {
+    "title": "Watermelon Juice",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Watermelon", "Sugar", "Water"],
+    "steps": [
+      "Cut watermelon into chunks.",
+      "Blend with water and sugar.",
+      "Strain if desired.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example66",
+    "videoTitle": "Watermelon Juice Recipe"
+  },
+  "lemonade": {
+    "title": "Lemonade",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Lemon", "Water", "Sugar", "Ice"],
+    "steps": [
+      "Juice the lemons.",
+      "Mix lemon juice, water, and sugar.",
+      "Serve over ice."
+    ],
+    "video": "https://www.youtube.com/embed/example67",
+    "videoTitle": "Lemonade Recipe"
+  },
+  "green-tea": {
+    "title": "Green Tea",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Green tea leaves", "Water", "Honey"],
+    "steps": [
+      "Boil water and pour over green tea leaves.",
+      "Steep for 2–3 minutes.",
+      "Add honey if desired.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example68",
+    "videoTitle": "Green Tea Recipe"
+  },
+  "herbal-tea": {
+    "title": "Herbal Tea",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 5 min • 🍽 1 serving • ⭐ Easy",
+    "ingredients": ["Herbs", "Water", "Honey"],
+    "steps": [
+      "Boil water.",
+      "Steep herbs in hot water for 3–5 minutes.",
+      "Add honey if desired.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example69",
+    "videoTitle": "Herbal Tea Recipe"
+  },
+  "chai-latte": {
+    "title": "Chai Latte",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 1 serving • ⭐ Medium",
+    "ingredients": ["Tea", "Milk", "Spices", "Sugar"],
+    "steps": [
+      "Boil tea with spices and water.",
+      "Add milk and sugar.",
+      "Simmer for 2–3 minutes.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example70",
+    "videoTitle": "Chai Latte Recipe"
+  },
+  "vegan-curry": {
+    "title": "Vegan Curry",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Chickpeas", "Coconut milk", "Tomato", "Spinach"],
+    "steps": [
+      "Sauté onions and garlic.",
+      "Add chickpeas, tomato, and coconut milk.",
+      "Simmer 15 minutes.",
+      "Add spinach and cook 5 more minutes.",
+      "Serve with rice."
+    ],
+    "video": "https://www.youtube.com/embed/example71",
+    "videoTitle": "Vegan Curry Recipe"
+  },
+  "vegan-wrap-2": {
+    "title": "Vegan Wrap",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 15 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tortilla", "Hummus", "Lettuce", "Tomato"],
+    "steps": [
+      "Spread hummus on tortilla.",
+      "Add lettuce and tomato.",
+      "Roll and slice.",
+      "Serve fresh."
+    ],
+    "video": "https://www.youtube.com/embed/example72",
+    "videoTitle": "Vegan Wrap Recipe"
+  },
+  "vegan-stir-fry-2": {
+    "title": "Vegan Stir Fry",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tofu", "Broccoli", "Carrot", "Soy sauce"],
+    "steps": [
+      "Cut tofu and vegetables.",
+      "Stir fry tofu until golden.",
+      "Add vegetables and cook 5–7 min.",
+      "Add soy sauce, mix, and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example73",
+    "videoTitle": "Vegan Stir Fry Recipe"
+  },
+  "vegan-smoothie-2": {
+    "title": "Vegan Smoothie",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Banana", "Spinach", "Almond milk", "Honey"],
+    "steps": [
+      "Blend all ingredients until smooth.",
+      "Serve chilled."
+    ],
+    "video": "https://www.youtube.com/embed/example74",
+    "videoTitle": "Vegan Smoothie Recipe"
+  },
+  "vegan-salad-2": {
+    "title": "Vegan Salad",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 10 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Lettuce", "Tomato", "Cucumber", "Avocado"],
+    "steps": [
+      "Chop vegetables.",
+      "Mix in a bowl.",
+      "Serve fresh."
+    ],
+    "video": "https://www.youtube.com/embed/example75",
+    "videoTitle": "Vegan Salad Recipe"
+  },
+  "vegan-soup-2": {
+    "title": "Vegan Soup",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Lentils", "Carrot", "Onion", "Celery"],
+    "steps": [
+      "Chop vegetables.",
+      "Cook lentils until soft.",
+      "Add vegetables, season, and simmer.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example76",
+    "videoTitle": "Vegan Soup Recipe"
+  },
+  "vegan-burger-2": {
+    "title": "Vegan Burger",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Bun", "Veggie patty", "Lettuce", "Tomato"],
+    "steps": [
+      "Cook patty.",
+      "Toast bun.",
+      "Assemble burger.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example77",
+    "videoTitle": "Vegan Burger Recipe"
+  },
+  "vegan-tacos-2": {
+    "title": "Vegan Tacos",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Tortilla", "Beans", "Lettuce", "Salsa"],
+    "steps": [
+      "Warm tortillas.",
+      "Prepare beans.",
+      "Fill tortillas and add toppings.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example78",
+    "videoTitle": "Vegan Tacos Recipe"
+  },
+  "vegetable-curry": {
+    "title": "Vegetable Curry",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Potato", "Carrot", "Peas", "Coconut milk"],
+    "steps": [
+      "Cook vegetables in coconut milk.",
+      "Simmer 20 minutes.",
+      "Season to taste.",
+      "Serve with rice."
+    ],
+    "video": "https://www.youtube.com/embed/example79",
+    "videoTitle": "Vegetable Curry Recipe"
+  },
+  "chicken-alfredo": {
+    "title": "Chicken Alfredo",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Pasta", "Chicken", "Cream", "Parmesan"],
+    "steps": [
+      "Cook pasta.",
+      "Cook chicken in a pan.",
+      "Add cream and parmesan to chicken.",
+      "Mix with pasta and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example80",
+    "videoTitle": "Chicken Alfredo Recipe"
+  },
+  "fish-tacos": {
+    "title": "Fish Tacos",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Fish", "Tortilla", "Cabbage", "Salsa"],
+    "steps": [
+      "Cook fish.",
+      "Warm tortillas.",
+      "Fill tortillas with fish, cabbage, and salsa.",
+      "Serve immediately."
+    ],
+    "video": "https://www.youtube.com/embed/example81",
+    "videoTitle": "Fish Tacos Recipe"
+  },
+  "beef-stir-fry": {
+    "title": "Beef Stir Fry",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 20 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Beef", "Soy sauce", "Broccoli", "Carrot"],
+    "steps": [
+      "Slice beef and vegetables.",
+      "Stir fry beef until brown.",
+      "Add vegetables and soy sauce.",
+      "Cook 5–7 minutes and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example82",
+    "videoTitle": "Beef Stir Fry Recipe"
+  },
+  "grilled-chicken": {
+    "title": "Grilled Chicken",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 35 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Chicken", "Olive oil", "Garlic", "Lemon"],
+    "steps": [
+      "Marinate chicken with olive oil, garlic, and lemon.",
+      "Grill until cooked through.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example83",
+    "videoTitle": "Grilled Chicken Recipe"
+  },
+  "spaghetti-bolognese": {
+    "title": "Spaghetti Bolognese",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 40 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Spaghetti", "Tomato", "Beef", "Onion"],
+    "steps": [
+      "Cook spaghetti.",
+      "Prepare beef sauce with tomato and onion.",
+      "Mix spaghetti with sauce.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example84",
+    "videoTitle": "Spaghetti Bolognese Recipe"
+  },
+  "lasagna": {
+    "title": "Lasagna",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 1 hr • 🍽 4 servings • ⭐ Medium",
+    "ingredients": ["Pasta", "Beef", "Tomato", "Cheese"],
+    "steps": [
+      "Layer pasta, beef sauce, and cheese.",
+      "Repeat layers and top with cheese.",
+      "Bake at 180°C for 35–40 minutes.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example85",
+    "videoTitle": "Lasagna Recipe"
+  },
+  "shrimp-scampi": {
+    "title": "Shrimp Scampi",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 25 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Shrimp", "Garlic", "Butter", "Lemon"],
+    "steps": [
+      "Sauté garlic in butter.",
+      "Add shrimp and cook until pink.",
+      "Add lemon juice and serve."
+    ],
+    "video": "https://www.youtube.com/embed/example86",
+    "videoTitle": "Shrimp Scampi Recipe"
+  },
+  "stuffed-peppers": {
+    "title": "Stuffed Peppers",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 45 min • 🍽 2 servings • ⭐ Medium",
+    "ingredients": ["Bell pepper", "Rice", "Beef", "Tomato"],
+    "steps": [
+      "Cook rice and beef.",
+      "Mix with tomato sauce.",
+      "Stuff mixture into peppers.",
+      "Bake 20–25 minutes.",
+      "Serve hot."
+    ],
+    "video": "https://www.youtube.com/embed/example87",
+    "videoTitle": "Stuffed Peppers Recipe"
+  },
+  "veggie-burger-dinner": {
+    "title": "Veggie Burger",
+    "image": "https://via.placeholder.com/150",
+    "info": "⏱ 30 min • 🍽 2 servings • ⭐ Easy",
+    "ingredients": ["Bun", "Veggie patty", "Lettuce", "Tomato"],
+    "steps": [
+      "Cook veggie patty.",
+      "Toast bun.",
+      "Assemble burger.",
+      "Serve warm."
+    ],
+    "video": "https://www.youtube.com/embed/example88",
+    "videoTitle": "Veggie Burger Recipe"
+  }
+}

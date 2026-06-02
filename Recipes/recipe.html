@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/recipe.css">
+</head>
+<body>
+    <main>
+        <section class="home">
+            <header class="navbar">
+                <h1 class="title">
+                    TheCozyCook
+                </h1>
+                <div>
+                    <img src="../IMG/bowl2.png" alt="" class="logo">
+                </div>
+                 <div class="menu-toggle" id="menuToggle">
+                    <img src="../IMG/ham2.png" alt="" id="hamburgerIcon" height="30px" width="30px">
+                
+                </div>
+                <nav class="links" id="links">
+                    <a href="../Home/index.html">Home</a>
+                    <a href="../RecipeGallery/gallery.html">Recipes</a>
+                    <button class="submit">
+                    Submit Recipe
+                </button>
+                    <img src="../IMG/exit.png" alt="" id="closeIcon" style="display:none;" height="50px" width="50px">
+                </nav>
+              
+            </header>
+        <section class="recipe-hero">
+        <h1 class="recipe-head">Recipes</h1>
+        <h2 class="recipe-title" id="recipe-title"></h2>
+        <div class="img_container" >
+        <img class="recipe-image" id="recipe-image" > 
+        </div>
+       
+        <div class="recipe-info"></div>
+        </section>
+        
+
+        <div class="recipe-instructions">
+        <div  class="ingredients" id="ingredients">
+            <h1 class="recipe-ing">Ingredients</h1>
+        </div>
+        <div class="recipe-steps" id="instructions">
+            <h1 class="recipe-ing">Instructions</h1>
+           
+        </div>
+        </div>
+
+        <div class="recipe-video">
+            <h1 class="recipe-vid-title" id="recipe-vid-title"> </h1>
+            <iframe id="recipe-video" width="560" height="315" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </main>
+    <script src="./recipe.js"></script>
+</body>
+</html>

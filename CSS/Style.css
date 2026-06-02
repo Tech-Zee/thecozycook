@@ -1,0 +1,1811 @@
+*{
+    padding: 0;
+}
+body{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #2b2b2b;
+}
+html{
+    scroll-behavior: smooth;
+}
+        /* Header */
+.title{
+    color: white;
+    font-size: 25px;
+    margin-top: 30px;
+}
+.logo{
+    display: none;
+    height: 30px;
+    width: 30px;
+}
+.logo2{
+    height: 40px;
+    width: 40px;
+}
+.navbar{
+    width: 100%;
+    height: 80px;
+    padding: 0;
+    display: flex;
+    justify-content:center;
+    align-content: center;      
+    z-index: 1000;
+    background-color:#2b2b2b;  
+    position: fixed;
+    top: 0;   
+    gap: 70px;
+}
+#hamburgerIcon{
+display: none;
+}
+.links{
+    padding: 25px;
+    word-spacing: 20px;
+    font-size: 20px;
+}
+ a:hover{
+    color:#c68642;
+}
+a{
+    text-decoration: none;
+     color:white;
+     font-size: 16px;
+}
+.submit{
+    padding: 13px;
+    border: 2px solid #c68642;
+    background-color: transparent;
+    color: white;
+    border-radius: 5px;
+    transition: background 0.5s ease-in-out;
+    margin-left:100px ;
+}
+.submit:hover{
+    background-color: #c68642;
+}
+.explore_btn{
+    padding: 13px;
+    width: 100px;
+    height: 60px;
+    border: 2px solid #c68642;
+    background-color: transparent;
+    color: white;
+    border-top-left-radius: 20px;
+    transition: background 0.5s ease-in-out;
+    font-size: 20px;
+}
+
+.explore_btn:hover{
+    background-color: #c68642;
+    color: white;
+}
+            /* Hero section */
+.home{
+    height: 550px;
+    width: auto;
+    background-color:darkslategrey;
+    background-image: url(../IMG/foodpic15.jpg);
+    background-position:center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+    object-fit: contain;
+    background-clip: padding-box;
+    position: relative;
+}
+.hero_section{
+    color: white;
+    position:absolute;
+    top: 200px;
+    left: 50px;
+}
+.Hero_text1{
+    font-size: 35px;
+}
+.Hero_text2{
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+.hero_form{
+    width: 600px;
+    border: 2px solid white;
+    border-radius: 10px;
+    height: auto;
+    padding: 5px;
+}
+.hero_input{
+    width: 300px;
+    height: 50px;
+    padding: 5px;
+    border-radius:5px ;
+    border: 2px solid transparent;
+    background-color: transparent;
+    outline: 2px solid transparent;
+    color: #c68642;
+}
+.hero_input:hover{
+    outline: 1px solid #c68642;
+}
+.hero_input::placeholder{
+    color: white;
+    font-size: 15px;
+}
+.hero_select{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    outline: 2px solid transparent;
+    height: 60px;
+    padding: 20px;
+    background-color: transparent;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 16px;
+    appearance: none;
+    color: #c68642;
+    border-radius: 5px;
+}
+select option{
+    background-color: white;
+    padding: 10px;
+    border-bottom: 2px solid #ccc;
+}
+.hero_select:hover{
+    outline: 1px solid #c68642;
+}
+           /* Recipe by category sect */
+
+.recipe_category{
+    height: 100%;
+    width: 100%;
+    background-color: #2b2b2b;
+    display: grid;
+    place-items: center;
+}
+.category_head{
+    font-size: 35px;
+    color: #c68642;
+    margin-bottom: 40px;
+}
+.category{
+    width: 600px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.recipe-paragraph{
+    color: white;
+    margin-top: -10px;
+    margin-bottom: 30px;
+    font-size: 20px;
+    text-align: center;
+}
+.recipe_cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 100px;
+    margin-top: 50px;
+    color: #c68642;
+}
+
+.card{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.5s ease-in-out;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+.card:active{
+    transform: scale(1.2);
+}
+.card1{
+    background: url(../IMG/foodpic10.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 250px;
+    height: 350px;
+    opacity: 0.6;
+    color: white;
+}
+.card2{
+    background: url(../IMG/foodpic9.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 250px;
+    height: 350px;
+    opacity: 0.6;
+}
+.card3{
+    background: url(../IMG/foodpic7.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 250px;
+    height: 350px;
+    opacity: 0.6;
+}
+.card4{
+    background: url(../IMG/foodpic8.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 250px;
+    height: 350px;
+    opacity: 0.6;
+    color: white;
+}
+.food{
+    position: absolute;
+    bottom: 25px;
+    font-size: 30px;
+}
+    /* Mid section */
+.mid{
+    height: 350px;
+    width: 100%;
+    background-image: url(../IMG/foodpic30.jpg);
+    background-position: 50% 50%;
+    background-repeat: repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    object-fit: contain;
+    background-clip: padding-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 100px;
+}
+.mid h1{
+    font-size: 40px;
+    color: white;
+}
+.sub_input input{
+    background-color: #2b2b2b;
+    height: 50px;
+    width: 300px;
+    outline: none;
+    border: 2px solid #c68642;
+    border-radius: 10px;
+    color: #c68642;
+    margin: 20px;
+}
+.sub_input input::placeholder{
+    color: #c68642;
+}
+.sub_input button{
+    padding: 12px;
+    background-color: #c68642;
+    outline: none;
+    border: 2px solid #2b2b2b;
+    border-radius: 10px;
+    color:#2b2b2b;
+    transition: background 0.5s ease-in-out;
+}
+.sub_input button:hover{
+    background-color: #2b2b2b;
+    color: #c68642;
+}
+
+            /* Blog */
+
+.Homeblog{
+    height: 100%;
+    background-color: #2b2b2b;
+}
+.blog_text{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    color: #c68642;
+    margin-bottom: 30px;
+}
+.blog_sect{
+    width: 600px;
+    margin-top: 30px;
+    text-align: center;
+}
+.blog_head{
+    font-size: 35px;
+}
+.blog_paragraph{
+    color: white;
+    font-size:16px;
+    margin-bottom: 50px;
+}
+.blogsect2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: auto;
+    gap: 50px;
+    padding: 5px;
+}
+.blogCategory{
+    height: 800px;
+    background-color:#c68642;
+    width: 500px;
+    margin-left: 8px;
+    border-radius: 10px;
+    font-size: 20px;
+    text-align: center;
+    line-height: 100px;
+    padding: 8px;
+    color: white;
+}
+             /* Blog Cards */
+
+.blogCards{
+    width: 100%;
+    height: 900px;
+    gap: 50px;
+    padding: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.Bcards{
+    width: 350px;
+    height: 400px;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+.cardText{
+    margin-top: 10px;
+    color: white;
+    text-align: center;
+}
+.cardPic{
+    text-align: center;
+    align-content: center;
+}
+.pic1{
+    height: 300px;
+    width: 100%;
+    background: url(../IMG/foodpic18.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+    transition: transform 0.5s ease-in-out;
+    overflow: hidden;
+}
+.pic2{
+    height: 300px;
+    width: 100%;
+    background: url(../IMG/foodpic23.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+    transition: transform 0.5s ease-in-out;
+    overflow: hidden;
+}
+.pic3{
+    height: 300px;
+    width: 100%;
+    background: url(../IMG/foodpic30.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+    transition: transform 0.5s ease-in-out;
+    overflow: hidden;
+}
+.pic4{
+    height: 300px;
+    width: 100%;
+    background: url(../IMG/foodpic26.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+    transition: transform 0.5s ease-in-out;
+    overflow: hidden;
+}
+.cardPic:hover{
+    transform:scale(1.02) ;
+}
+.allergens{
+    color:#c68642;
+    font-size: 20px;
+}
+.allergens:hover{
+    color: white;
+}
+        /* Dessert Section */
+
+        
+.dessert_text{
+    background-color: #2b2b2b;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+.dessert_heading{
+    margin-top: 40px;
+    text-align: center;
+    color: white;
+   background-color: #2b2b2b;
+   margin-bottom: 50px;
+}
+
+.dessert_head{
+    font-size: 40px;
+    color: #c68642;
+   
+}
+.dessert_sect{
+    height: 100%;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px;
+    background-color: #2b2b2b;
+    margin-bottom: 50px;
+}
+.dessert_pic{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-wrap:wrap ;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 8px;
+
+}
+
+.dessert_blog{
+    height:400px ;
+    width: 400px;
+    border-radius: 10px;
+}
+.dessert_meal{
+    text-align: center;
+    background-image: url(../IMG/foodpic31.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dessert_meal2{
+    text-align: center;
+    background-image: url(../IMG/foodpic25.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dessert_meal3{
+    text-align: center;
+    background-image: url(../IMG/foodpic29.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dessert_meal4{
+    text-align: center;
+    background-image: url(../IMG/foodpic12.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dessert_meal5{
+    text-align: center;
+    background-image: url(../IMG/foodpic24.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dessert_meal6{
+    text-align: center;
+    background-image: url(../IMG/foodpic14.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dessert_meal7{
+    text-align: center;
+    background-image: url(../IMG/foodpic20.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dessert_meal8{
+    text-align: center;
+    background-image: url(../IMG/foodpic27.jpg);
+    height: 300px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-attachment: local;
+    border-radius: 10px ;
+}
+.dmeal{
+    transition: transform 0.5s ease-in-out;
+}
+.dmeal:hover{
+    transform: scale(1.03);
+}
+.dmeal_write{
+    color: #c68642;
+    text-align: center;
+    margin-top: 5px;
+    font-size: 16px;
+}
+.dlist{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    list-style-type: square;
+    text-align: center;
+    color: white;
+}
+.follow{
+    width: 30%;
+    height: 500px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    margin-right: 10px;
+    background-color: #c68642;
+}
+.fWrite{
+    color: #2b2b2b;
+    font-size: 25px;
+    text-align: center;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.fButton{
+    height: 50px;
+   width: 250px;
+   padding: 8px;
+   font-size: 20px;
+   background-color: wheat;
+   border: 2px solid transparent;
+   border-radius: 10px;
+  
+}
+.fB1{
+    color:rgb(255, 52, 255) ;
+    transition: background-color 0.8s ease-in-out;
+}
+.fB1:hover{
+    background-color: rgb(255, 52, 255);
+    color:white;
+}
+.fB2{
+    color:blue ;
+    transition: background-color 0.8s ease-in-out;
+}
+.fB2:hover{
+    background-color: blue;
+    color:white;
+}
+.fB3{
+    color: red;
+    transition: background-color 0.8s ease-in-out;
+}
+.fB3:hover{
+    background-color: red;
+    color:white;
+}
+.fB4{
+    color: rgb(55, 179, 220);
+    transition: background-color 0.8s ease-in-out;
+}
+.fB4:hover{
+    background-color: rgb(68, 183, 222);
+    color:white;
+}
+.main_course{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #2b2b2b;
+}
+
+.sub-Course{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.mCourseBlog{
+    height: 300px;
+    width: 400px;
+    border: 2px solid transparent;
+    background: url(../IMG/foodpic28.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    opacity: 0.7;
+    transition: transform 0.5s ease-in-out;
+    border-radius:10px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mBlog2{
+    background: url(../IMG/foodpic22.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    opacity: 0.7;
+}
+.mBlog3{
+    background: url(../IMG/foodpic26.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    opacity: 0.7;
+}
+.mCourseBlog:hover{
+    transform: scale(1.03);
+}
+.mainCoursePics{
+     background: url(../IMG/foodpic1.jpg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-clip: border-box;
+    height: 350px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.Mwrites{
+    color: #c68642;
+    font-size: 30px;
+  
+}
+.vidContainer{
+    height: 100%;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+     gap: 30px;
+}
+.vidContainer iframe{
+    border-radius: 12px;
+   
+    background-color: #2b2b2b;
+}
+
+                /* Featured recipes */
+.feat_cards{
+    height: 300px;
+    width: 400px;
+    background-color: #2b2b2b;
+    border-radius: 12px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.2s ease;
+    position: relative;
+}
+.span{
+    position: absolute;
+    top: 200px;
+    left: 30px;
+}
+.feat_cards:hover{
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(255, 200, 100, 0.2);
+}
+.featcard_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+.card-1{
+     background: url(../IMG/lavacake.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-2{
+     background: url(../IMG/toast.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-3{
+     background: url(../IMG/pasta.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-4{
+     background: url(../IMG/smoothie.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+}
+.card-5{
+     background: url(../IMG/cheesecake.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+}
+.card-6{
+     background: url(../IMG/chicken.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+ /* healthy choice */
+.card-i{
+     background: url(../IMG/smoothie.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-ii{
+     background: url(../IMG/quinoa.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-iii{
+     background: url(../IMG/toastpea.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-iv{
+     background: url(../IMG/oats.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-v{
+     background: url(../IMG/chick.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+.card-vi{
+     background: url(../IMG/buddhabowl.jpeg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    color: white;
+}
+
+
+    /* About */
+.about_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    gap: 30px;
+}
+.about_img{
+    background: url(../IMG/chef2.png);
+    background-position: 40% 40%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: local;
+    background-clip: border-box;
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+}
+.about_text
+{
+    height: 400px;
+    width: 400px;  
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    line-height: 50px;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+}
+.about_section{
+    margin-bottom: 150px;
+    margin-top: 100px;
+}
+            /* Contact */
+
+.contact_header{
+    text-align: center;
+    color: #c68642;
+    font-size: 25px;
+}
+.contact_bars{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-bottom: 150px;
+    
+}
+.bar:hover{
+    transform: scale(1.02);
+}
+.bar{
+    height: 200px;
+    width: 300px;
+    background-color: #2b2b2b;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease-in-out;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    gap: 20px;
+}
+.number{
+    background-color: #c68642;
+}
+.contact{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 80px;
+}
+.contact_header2{
+    color: #c68642;
+    text-align: justify;
+    /* margin-left: 30px; */
+}
+.contact_img {
+    height: 100%;
+    width: 350px;
+    background-color: #2b2b2b;
+    /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5); */
+    overflow: hidden;
+    line-height: 70px;
+}
+.contact_img img{
+    height: 100%;
+    width: 300px;
+}
+.contact_form{
+    height: 100%;
+    width: 300px;
+    padding: 8px;
+    line-height: 70px;
+}
+.contact_form input{
+    outline: none;
+    background-color: transparent;
+    color:#c68642;
+    padding: 10px;
+    width: 250px;
+    border: transparent;
+    border-bottom: 2px solid #c68642;
+}
+.contact_form input::placeholder{
+    color: #c68642;
+}
+.contact_form textarea{
+    outline: none;
+    background-color: transparent;
+    color:#c68642;
+    padding: 10px;
+    width: 250px;
+    border: transparent;
+    border-bottom: 2px solid #c68642;
+}
+.contact_form textarea::placeholder{
+    color: #c68642;
+}
+.contact_btn{
+    outline: none;
+    border: 2px solid #c68642;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: transparent;
+    transition: background 0.5s ease-in-out;
+    color:#c68642;
+    height: 50px;
+}
+.contact_btn:hover{
+    background-color: #c68642;
+    color: white;
+}
+            /* Footer */
+.footer{
+    background-color:#c68642;
+    height: 450px;
+    width: 100%;
+    color:white;
+    margin-top: 30px;
+}
+.footer-section_links a{
+    color: white;
+    font-size: 18px;
+    gap: 20px;
+}
+.footer-section_links a:hover{
+    color: black;
+}
+.footer-section_links{
+    color: white;
+    gap: 50px;
+    height: 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.footlink_header{
+    font-size: 20px;
+    padding: 8px;
+}
+.footer-section_social a{
+    color: white;
+    font-size: 20px;
+}
+.footer-section_social a:hover{
+    color: black;
+}
+.footer-section_social{
+    color: white;
+    margin-top: 20px;
+    height: 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 30px;
+    padding: 8px;
+}
+.footer-section_about{
+    font-size: 20px;
+    padding: 8px;
+}
+.social_text{
+    font-size: 25px;
+}
+.footer_bottom{
+    font-size: 15px;
+}
+
+
+            /* Contact Section */
+
+
+
+/* Responsiveness */
+
+/* Mobile */
+
+@media (min-width: 320px) and (max-width: 480px) {
+     .links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        justify-content: flex-start;
+        align-items: items;
+        text-align: left;
+        flex-wrap: wrap;
+        z-index: 100;
+        width: 300px;
+        height: 400px;
+        background-color:#2b2b2b;
+        gap: 15px;
+    }
+    #hamburgerIcon{
+        display: block;
+        font-size: 24px;
+        color: #c68642;
+        background-color:#c68642;
+        margin-top: 10px;
+    }
+    #hamburgerIcon:hover {
+        color:#2b2b2b;
+}
+    .menu-toggle {
+    display: block; /* show hamburger */
+  }
+    .links a {
+    padding: 5px 0;
+  }
+    #closeIcon{
+    background-color:#c68642;
+    display: block;
+  }
+.title{
+    display: none;
+}
+.logo{
+    display: block;
+    height: 50px;
+    width: 50px;
+    padding: 0;
+}
+
+          /* Hero Section */
+
+.home{
+    height: 400px;
+    width: auto;
+}
+.hero_section{
+    color: white;
+    position:absolute;
+    top: 50px;
+    left: 20px;
+}
+.Hero_text1{
+    font-size: 28px;
+}
+.Hero_text2{
+    font-size: 20px;
+}
+.hero_form{
+    width: 300px;
+    border: 2px solid white;
+    border-radius: 10px;
+    height: auto;
+    padding: 5px;
+}
+.hero_input{
+    width: 300px;
+    height: 50px;
+    padding: 5px;
+    border-radius:5px ;
+    border: 2px solid transparent;
+    background-color: transparent;
+    outline: 2px solid transparent;
+    color: #c68642;
+}
+
+          /* Category Section */
+   
+.recipe_category{
+    display: flex;
+    place-items: center;
+    flex-wrap: wrap;
+}
+    /* Mid section */
+.mid{
+    height: 100%;
+    gap: 30px;
+}
+.mid h1{
+    font-size: 30px;
+    color: white;
+}
+.sub_input button{
+    margin-left:25px;
+}
+
+            /* Blog */
+
+.Homeblog{
+    height: 100%;
+    background-color: #2b2b2b;
+}
+
+.blog_sect{
+    width: 300px;
+    margin-top: 30px;
+    text-align: center;
+}
+.blog_head{
+    font-size: 40px;
+}
+.blogCategory{
+    display: none;
+}
+.blogCards{
+    height: 100%;
+}
+
+
+        /* Dessert Section */
+.dessert_heading{
+    text-align: center;
+}
+.dessert_head{
+    font-size: 40px;
+    color: #c68642;
+   
+}
+.dessert_sect{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.dessert_pic{
+    width: 100%;
+}
+
+.dessert_blog{
+    height:400px ;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.follow{
+    width: 300px;
+}
+        /* Main course */
+
+.sub-Course{
+    flex-direction: column;
+    gap: 40px;
+}
+
+.mCourseBlog{
+    height: 300px;
+    width: 300px;
+}
+
+.Mwrites{
+    color:#c68642;
+    font-size: 30px;
+    margin-top: 200px;
+  
+}
+
+         /* Video Section */
+
+.vidContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+     gap: 50px;
+}
+.vidContainer iframe{
+    border-radius: 12px;
+    width: 300px;
+    background-color: #2b2b2b;
+}
+
+                /* Featured recipes */
+.feat_cards{
+    height: 300px;
+    width: 300px;
+}
+.span{
+    position: absolute;
+    top: 200px;
+    left: 20px;
+}
+
+    /* About */
+
+.about_container{
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.about_img{
+    width: 300px;
+}
+.about_text{
+    width: 300px;
+}
+ /* contact */
+
+ .bar{
+    width: 300px;
+ }
+ .contact_form{
+    width: 300px;
+ }
+            /* Footer */
+.footer{
+    background-color:#c68642;
+    height: 100%;
+    width: 100%;
+    color:white;
+    margin-top: 30px;
+}
+
+.footer-section_links{
+    height: 100%;
+    display: flex;
+    justify-content:baseline;
+    align-items:baseline;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-left: 30px;
+}
+.footer-section_social{
+    color: white;
+    margin-top: 20px;
+    height: 100%;
+    display: flex;
+    justify-content:baseline;
+    align-items:baseline;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-left: 30px;
+    gap: 50px;
+    margin-bottom: 30px;
+    padding: 8px;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+}
+
+@media (min-width: 481px) and (max-width:768px) {
+     .links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        justify-content: flex-start;
+        align-items: items;
+        text-align: left;
+        flex-wrap: wrap;
+        z-index: 100;
+        width: 300px;
+        height: 500px;
+        gap: 15px;
+        background-color: #2b2b2b;
+    }
+    #hamburgerIcon{
+        display: block;
+        font-size: 24px;
+        background-color: #c68642;
+    }
+    #hamburgerIcon:hover {
+        color:#2b2b2b;
+}
+    .menu-toggle {
+    display: block; /* show hamburger */
+  }
+    .links a {
+    padding: 5px 0;
+  }
+    #closeIcon{
+    background-color:#c68642;
+    display: block;
+  }
+.title{
+    display: none;
+}
+.logo{
+    display: block;
+}
+    /* Mid section */
+.mid{
+    height: 100%;
+    gap: 30px;
+}
+.mid h1{
+    font-size: 30px;
+    color: white;
+}
+.sub_input button{
+    margin-left:25px;
+}
+
+          /* Hero Section */
+.home{
+    height: 500px;
+    width: auto;
+}
+.hero_section{
+    color: white;
+    position:absolute;
+    top: 50px;
+    left: 20px;
+}
+.Hero_text1{
+    font-size: 35px;
+}
+.Hero_text2{
+    font-size: 25px;
+}
+.hero_form{
+    width: 500px;
+}
+
+          /* Category Section */
+   
+.recipe_category{
+    display: flex;
+    place-items: center;
+    flex-wrap: wrap;
+}
+.category{
+    width: 100%;
+    text-align: center;
+}
+    /* Mid section */
+.mid{
+    height: 350px;
+    width: 100%;
+    background-image: url(../IMG/foodpic30.jpg);
+    background-position: 50% 50%;
+    background-repeat: repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    object-fit: contain;
+    background-clip: padding-box;
+}
+
+            /* Blog */
+
+.Homeblog{
+    height: 100%;
+    background-color: #2b2b2b;
+}
+
+.blog_head{
+    font-size: 40px;
+}
+.blogCategory{
+    display: none;
+}
+.blogCards{
+    height: 100%;
+}
+.Bcards{
+    width: 400px;
+}
+
+        /* Dessert Section */
+.dessert_head{
+    font-size: 35px;
+    color: #c68642;
+   
+}
+.dessert_sect{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.dessert_pic{
+    width: 100%;
+}
+
+.dessert_blog{
+    height:400px ;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.follow{
+    width: 400px;
+}
+        /* Main course */
+
+.sub-Course{
+    flex-direction: column;
+    gap: 40px;
+}
+
+.mCourseBlog{
+    height: 400px;
+    width: 400px;
+}
+
+.Mwrites{
+    color:#c68642;
+    font-size: 30px;
+    margin-top: 200px;
+  
+}
+
+         /* Video Section */
+
+.vidContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+     gap: 50px;
+}
+.vidContainer iframe{
+    border-radius: 12px;
+   
+    background-color: #2b2b2b;
+}
+
+                /* Featured recipes */
+.feat_cards{
+    height: 300px;
+    width: 300px;
+}
+.span{
+    position: absolute;
+    top: 200px;
+    left: 20px;
+}
+
+    /* About */
+
+.about_container{
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+
+            /* Footer */
+.footer{
+    background-color:#c68642;
+    height: 100%;
+    width: 100%;
+    color:white;
+    margin-top: 30px;
+}
+
+.footer-section_links{
+    height: 100%;
+    display: flex;
+    justify-content:baseline;
+    align-items:baseline;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-left: 30px;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+}
+
+        /* Tablet */
+        
+@media (min-width: 769px) and (max-width:1023px){
+    .links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        justify-content: flex-start;
+        align-items: items;
+        text-align: left;
+        flex-wrap: wrap;
+        z-index: 100;
+        width: 300px;
+        height: 500px;
+        gap: 15px;
+        background-color: #2b2b2b;
+    }
+    #hamburgerIcon{
+        display: block;
+        font-size: 24px;
+        background-color: #c68642;
+        margin-top: 30px;
+    }
+    #hamburgerIcon:hover {
+        color:#2b2b2b;
+}
+    .menu-toggle {
+    display: block; /* show hamburger */
+  }
+    .links a {
+    padding: 5px 0;
+  }
+    #closeIcon{
+    background-color:#c68642;
+    display: block;
+  }
+    
+    .title{
+        display: block;
+    }
+    /* .logo{
+        display: block;
+    } */
+    .home{
+    height: 550px;
+    width: auto;
+}
+    .Homeblog{
+    height: 100%;
+    background-color: #2b2b2b;
+}
+.vidContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+     gap: 50px;
+}    /* Mid section */
+.mid{
+    height: 100%;
+    gap: 30px;
+}
+.mid h1{
+    font-size: 30px;
+    color: white;
+}
+.sub_input button{
+    margin-left:25px;
+}
+
+                /* Featured recipes */
+.feat_cards{
+    height: 300px;
+    width: 300px;
+}
+.featcard_container{
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.span{
+    position: absolute;
+    top: 200px;
+    left: 20px;
+}
+
+    /* About */
+
+.about_container{
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+
+/* .blog_sect{
+    width: 400px;
+    margin-top: 30px;
+    text-align: center;
+} */
+.blog_head{
+    font-size: 40px;
+}
+.blogCategory{
+    display: none;
+}
+.blogCards{
+    height: 100%;
+}
+.Bcards{
+    width: 400px;
+}
+
+ /* Dessert Section */
+.dessert_head{
+    font-size: 40px;
+    color: #c68642;
+   
+}
+.dessert_sect{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.dessert_pic{
+    width: 100%;
+}
+
+.dessert_blog{
+    height:400px ;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.follow{
+    width: 400px;
+}
+}
+
+         /* Desktop */
+
+@media (min-width: 1024px) and (max-width:1300px){
+         .title{
+        display:none;
+        
+    }
+    .logo{
+        display: block;
+        margin-top: 30px;
+    }
+    /* Category Section */
+   
+.recipe_category{
+    display: flex;
+    place-items: center;
+    flex-wrap: wrap;
+}
+.category{
+    width: 100%;
+    text-align: center;
+}
+    /* Mid section */
+.mid{
+    height: 350px;
+    width: 100%;
+    background-image: url(../IMG/foodpic30.jpg);
+    background-position: 50% 50%;
+    background-repeat: repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    object-fit: contain;
+    background-clip: padding-box;
+}
+
+            /* Blog */
+
+.Homeblog{
+    height: 100%;
+    background-color: #2b2b2b;
+}
+
+.blog_head{
+    font-size: 40px;
+}
+.blogCategory{
+    display: none;
+}
+.blogCards{
+    height: 100%;
+}
+.Bcards{
+    width: 400px;
+}
+
+        /* Dessert Section */
+.dessert_head{
+    font-size: 40px;
+    color: #c68642;
+   
+}
+.dessert_sect{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.dessert_pic{
+    width: 100%;
+}
+
+.dessert_blog{
+    height:400px ;
+    width: 300px;
+    border-radius: 10px;
+}
+
+
+.dessert_blog{
+    height:400px ;
+    width: 300px;
+    border-radius: 10px;
+}
+.follow{
+    width: 500px;
+}
+}
